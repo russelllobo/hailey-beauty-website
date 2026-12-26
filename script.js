@@ -4,7 +4,7 @@ const SITE_CONFIG = {
   bookingProvider: "",
   instagramUrl: "https://www.instagram.com/haileybeauty.studio/",
   tiktokUrl: "https://www.tiktok.com/@haileybeautyldn",
-  rednoteUrl: "https://www.xiaohongshu.com/search_result?keyword=hk_beauty",
+  rednoteUrl: "https://xhslink.cn/m/9gQyYH2ZWhc",
   whatsappUrl: "",
   facebookUrl: "https://facebook.com/Hailey-Beauty-61592080256705",
   phone: "",
@@ -31,7 +31,10 @@ const translations = {
     navPrices: "Prices",
     navStory: "Our story",
     bookNow: "Book now",
+    viewTreatments: "View treatments",
     messageUs: "Message us",
+    contactChoose: "Choose how you’d like to get in touch.",
+    contactClose: "Close",
     bookConsultation: "Book a consultation",
     enquireInstagram: "Enquire on Instagram",
     heroAnnouncement: "Free skin analysis included",
@@ -44,8 +47,6 @@ const translations = {
     heroTrustHerbal: "Herbal",
     heroTrustOrigin: "Hong Kong",
     heroTrustLocation: "Oxford Circus",
-    priceBarTitle: "Book a treatment",
-    priceBarNote: "Free skin analysis",
     viewPrices: "View treatments & prices",
     proofPractice: "30 years of salon practice",
     proofOrigin: "Rooted in Hong Kong",
@@ -64,12 +65,7 @@ const translations = {
     pricesKicker: "Treatments & prices",
     pricesLead: "Browse every facial, package and waxing service by category — treatment lengths and prices are always shown up front.",
     aboutKicker: "Our point of view",
-    aboutTitle: "Hong Kong practice, made personal in London.",
-    aboutLead: "Hailey Beauty grew from two Hong Kong salons and a personal understanding of persistent acne.",
-    aboutCopy: "That experience still shapes the studio: careful skin reading, herbal knowledge, considered technology and treatments tailored without pressure.",
-    yearsPractice: "years of practice",
-    hongKongSalons: "Hong Kong salons",
-    consultLanguages: "consultation languages",
+    aboutTitle: "Hong Kong beauty in London.",
     aboutCaption: "Herbal knowledge · careful technique",
     locationLabel: "London studio",
     locationAddress: "52–53 Margaret Street",
@@ -140,7 +136,10 @@ const translations = {
     navPrices: "价目",
     navStory: "我们的故事",
     bookNow: "立即预约",
+    viewTreatments: "查看护理项目",
     messageUs: "联系我们",
+    contactChoose: "请选择联系方式。",
+    contactClose: "关闭",
     bookConsultation: "预约皮肤咨询",
     enquireInstagram: "Instagram 咨询",
     heroAnnouncement: "包含免费皮肤分析",
@@ -153,8 +152,6 @@ const translations = {
     heroTrustHerbal: "草本护理",
     heroTrustOrigin: "源自香港",
     heroTrustLocation: "Oxford Circus",
-    priceBarTitle: "预约护理",
-    priceBarNote: "免费皮肤分析",
     viewPrices: "查看护理与价目",
     proofPractice: "30年美容院实践",
     proofOrigin: "源自香港",
@@ -173,12 +170,7 @@ const translations = {
     pricesKicker: "护理与价目",
     pricesLead: "按类别浏览全部面部护理、套餐及脱毛服务，护理时长与价格一目了然。",
     aboutKicker: "我们的理念",
-    aboutTitle: "香港经验，在伦敦用心延续。",
-    aboutLead: "Hailey Beauty 从香港两间美容院和对顽固痘痘的亲身理解中成长。",
-    aboutCopy: "这段经历仍影响着工作室：细致了解肤况、草本知识、谨慎使用仪器，并在没有压力的情况下定制护理。",
-    yearsPractice: "年护理实践",
-    hongKongSalons: "间香港美容院",
-    consultLanguages: "种咨询语言",
+    aboutTitle: "香港美容，尽在伦敦。",
     aboutCaption: "草本知识 · 细致技术",
     locationLabel: "伦敦工作室",
     locationAddress: "52–53 Margaret Street",
@@ -249,7 +241,10 @@ const translations = {
     navPrices: "價目",
     navStory: "我哋嘅故事",
     bookNow: "立即預約",
+    viewTreatments: "查看護理項目",
     messageUs: "聯絡我哋",
+    contactChoose: "請選擇聯絡方式。",
+    contactClose: "關閉",
     bookConsultation: "預約皮膚諮詢",
     enquireInstagram: "Instagram 查詢",
     heroAnnouncement: "包括免費皮膚分析",
@@ -262,8 +257,6 @@ const translations = {
     heroTrustHerbal: "草本護理",
     heroTrustOrigin: "源自香港",
     heroTrustLocation: "Oxford Circus",
-    priceBarTitle: "預約護理",
-    priceBarNote: "免費皮膚分析",
     viewPrices: "睇護理同價目",
     proofPractice: "30年美容院實踐",
     proofOrigin: "源自香港",
@@ -282,12 +275,7 @@ const translations = {
     pricesKicker: "護理同價目",
     pricesLead: "按類別睇晒所有面部護理、套餐同脫毛服務，時長同價格一清二楚。",
     aboutKicker: "我哋嘅理念",
-    aboutTitle: "香港經驗，喺倫敦用心延續。",
-    aboutLead: "Hailey Beauty 由香港兩間美容院同對頑固暗瘡嘅親身理解中成長。",
-    aboutCopy: "呢段經歷依然影響工作室：細心了解膚況、草本知識、謹慎使用儀器，同埋冇壓力嘅度身護理。",
-    yearsPractice: "年護理實踐",
-    hongKongSalons: "間香港美容院",
-    consultLanguages: "種諮詢語言",
+    aboutTitle: "香港美容，盡在倫敦。",
     aboutCaption: "草本知識 · 細緻技術",
     locationLabel: "倫敦工作室",
     locationAddress: "52–53 Margaret Street",
@@ -361,22 +349,28 @@ const siteMenu = document.querySelector("[data-site-menu]");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 function addTreatmentBookingLinks() {
-  document.querySelectorAll(".price-panel .treatment-head").forEach((header) => {
-    if (header.querySelector(".treatment-book")) return;
+  document.querySelectorAll(".price-panel .treatment-body").forEach((body) => {
+    if (body.querySelector(".treatment-book")) return;
 
     const bookingLink = document.createElement("a");
     bookingLink.className = "treatment-book";
     bookingLink.dataset.bookingLink = "";
     bookingLink.dataset.i18n = "bookNow";
     bookingLink.textContent = translations.en.bookNow;
-    header.append(bookingLink);
+    body.append(bookingLink);
   });
 }
 
-document.querySelectorAll(".price-panel .treatment").forEach((treatment) => {
-  treatment.addEventListener("click", (event) => {
-    if (event.target.closest("a")) return;
-    treatment.classList.toggle("is-expanded");
+document.querySelectorAll(".price-panel").forEach((panel) => {
+  const treatments = [...panel.querySelectorAll("details.treatment")];
+  treatments[0].open = true;
+  treatments.forEach((treatment) => {
+    treatment.addEventListener("toggle", () => {
+      if (!treatment.open) return;
+      treatments.forEach((other) => {
+        if (other !== treatment) other.open = false;
+      });
+    });
   });
 });
 
@@ -529,7 +523,6 @@ document.querySelectorAll(".site-nav a").forEach((link) => {
 });
 
 const priceTabs = [...document.querySelectorAll(".price-tab")];
-
 function activatePriceTab(tab, moveFocus = false) {
   priceTabs.forEach((item) => {
     const isActive = item === tab;
@@ -543,7 +536,7 @@ function activatePriceTab(tab, moveFocus = false) {
   });
 
   if (moveFocus) tab.focus();
-  tab.scrollIntoView({ behavior: prefersReducedMotion.matches ? "auto" : "smooth", block: "nearest", inline: "center" });
+  if (tab.offsetParent) tab.scrollIntoView({ behavior: prefersReducedMotion.matches ? "auto" : "smooth", block: "nearest", inline: "center" });
 }
 
 priceTabs.forEach((tab, index) => {
@@ -859,3 +852,163 @@ updateDepth();
   document.addEventListener("visibilitychange", updateAuto);
   prefersReducedMotion.addEventListener("change", updateAuto);
 })();
+
+
+const heroVideos = [...document.querySelectorAll('.mobile-hero-video')];
+if (heroVideos.length === 2) {
+  const clips = [...document.querySelectorAll('.reel-video')].map(video => video.getAttribute('src').replace('/reel/', '/hero/').replace('.mp4', '-2s.mp4'));
+  const mobile = window.matchMedia('(max-width: 640px)');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let active = 0;
+  let clip = 0;
+  let transitioning = false;
+  let visible = true;
+  const canPlay = () => mobile.matches && !reduced.matches && !document.hidden && visible;
+  const prepareNext = () => {
+    if (!mobile.matches) return;
+    const next = heroVideos[1 - active];
+    next.src = clips[(clip + 1) % clips.length];
+    next.load();
+  };
+  const syncPlayback = () => {
+    if (!canPlay()) heroVideos.forEach(video => video.pause());
+    else heroVideos[active].play().catch(() => {});
+  };
+  const advance = async () => {
+    if (transitioning || !canPlay()) return;
+    const outgoing = heroVideos[active];
+    const incoming = heroVideos[1 - active];
+    transitioning = true;
+    try {
+      await incoming.play();
+      if (!canPlay()) {
+        incoming.pause();
+        transitioning = false;
+        return;
+      }
+      outgoing.classList.add('mobile-hero-video-next');
+      incoming.classList.remove('mobile-hero-video-next');
+      active = 1 - active;
+      clip = (clip + 1) % clips.length;
+      window.setTimeout(() => {
+        outgoing.pause();
+        prepareNext();
+        transitioning = false;
+      }, 450);
+    } catch {
+      transitioning = false;
+    }
+  };
+  heroVideos.forEach((video, index) => {
+    video.autoplay = false;
+    video.muted = true;
+    video.defaultMuted = true;
+    video.playsInline = true;
+    for (const event of ['loadeddata', 'canplay']) {
+      video.addEventListener(event, () => {
+        if (index === active && video.paused) syncPlayback();
+      });
+    }
+    video.addEventListener('ended', () => { if (index === active) advance(); });
+  });
+  mobile.addEventListener('change', () => { prepareNext(); syncPlayback(); });
+  reduced.addEventListener('change', syncPlayback);
+  document.addEventListener('visibilitychange', syncPlayback);
+  window.addEventListener('pageshow', syncPlayback);
+  document.addEventListener('touchend', () => {
+    if (heroVideos[active].paused) syncPlayback();
+  }, {passive: true});
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    document.body.classList.toggle('hero-in-view', visible);
+    syncPlayback();
+  }, { threshold: 0.3 }).observe(document.querySelector('.mobile-video-hero'));
+  heroVideos[0].addEventListener('playing', prepareNext, {once: true});
+  syncPlayback();
+  if (!heroVideos[0].paused && heroVideos[0].readyState >= 3) {
+    heroVideos[0].removeEventListener('playing', prepareNext);
+    prepareNext();
+  }
+}
+
+const studioCarousel = document.querySelector('.studio-carousel');
+if (studioCarousel) {
+  const track = studioCarousel.querySelector('.studio-carousel-track');
+  const photos = [...track.querySelectorAll('img')];
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const firstCopy = photos[0].cloneNode(true);
+  firstCopy.alt = '';
+  firstCopy.setAttribute('aria-hidden', 'true');
+  track.append(firstCopy);
+  let visible = false;
+  let interacting = false;
+  let frame;
+  let resumeTimer;
+  let resumeAfter = 0;
+  let previousTime;
+  let position = 0;
+  const tick = time => {
+    const cycleWidth = photos.length * track.clientWidth;
+    const elapsed = previousTime === undefined ? 0 : Math.min(time - previousTime, 64);
+    previousTime = time;
+    position = (position + elapsed * 0.036) % cycleWidth;
+    track.scrollLeft = position;
+    frame = requestAnimationFrame(tick);
+  };
+  const updateAuto = () => {
+    cancelAnimationFrame(frame);
+    frame = undefined;
+    previousTime = undefined;
+    clearTimeout(resumeTimer);
+    if (!visible || interacting || track.matches(':focus-visible') || reduced.matches || document.hidden) return;
+    const remaining = resumeAfter - performance.now();
+    if (remaining > 0) {
+      resumeTimer = window.setTimeout(updateAuto, remaining);
+      return;
+    }
+    position = track.scrollLeft;
+    frame = requestAnimationFrame(tick);
+  };
+  const resumeAfterGesture = () => {
+    interacting = false;
+    resumeAfter = performance.now() + 900;
+    updateAuto();
+  };
+  track.addEventListener('pointerdown', () => { interacting = true; updateAuto(); });
+  window.addEventListener('pointerup', () => { if (interacting) resumeAfterGesture(); });
+  window.addEventListener('pointercancel', () => { if (interacting) resumeAfterGesture(); });
+  track.addEventListener('wheel', resumeAfterGesture, {passive: true});
+  track.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    const direction = event.key === 'ArrowRight' ? 1 : -1;
+    const cycleWidth = photos.length * track.clientWidth;
+    const target = (track.scrollLeft + direction * track.clientWidth + cycleWidth) % cycleWidth;
+    track.scrollTo({left: target, behavior: reduced.matches ? 'instant' : 'smooth'});
+  });
+  track.addEventListener('focus', updateAuto);
+  track.addEventListener('blur', updateAuto);
+  document.addEventListener('visibilitychange', updateAuto);
+  reduced.addEventListener('change', updateAuto);
+  window.addEventListener('resize', updateAuto);
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    updateAuto();
+  }, {threshold: 0.3}).observe(studioCarousel);
+}
+
+const contactDialog = document.querySelector('#contact-dialog');
+if (contactDialog) {
+  document.querySelectorAll('[data-contact-open]').forEach(button => button.addEventListener('click', () => {
+    contactDialog.querySelector('[data-contact-close]').setAttribute('aria-label', translations[currentLang].contactClose);
+    contactDialog.showModal();
+  }));
+  contactDialog.querySelectorAll('.contact-option').forEach(link => {
+    link.addEventListener('click', () => contactDialog.close());
+  });
+  contactDialog.addEventListener('click', event => {
+    if (event.target !== contactDialog) return;
+    const bounds = contactDialog.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) contactDialog.close();
+  });
+}

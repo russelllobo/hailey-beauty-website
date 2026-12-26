@@ -9,7 +9,7 @@
       content="Hailey Beauty brings 30 years of Hong Kong facial practice to London, with tailored herbal treatments for acne-prone, reactive and weather-stressed skin."
     />
     <meta name="theme-color" content="#173a2a" />
-    <meta name="ga4-id" content="G-DPZTNLK7BG" />
+    <meta name="ga4-id" content="G-PS8DH1WPN5" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Hailey Beauty | Herbal skin treatments" />
     <meta property="og:description" content="Hong Kong herbal facial practice, now in London." />
@@ -26,7 +26,7 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;600&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+SC:wght@400;500&amp;family=Noto+Serif+TC:wght@400;500&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=33" />
+    <link rel="stylesheet" href="./styles.css?v=51" />
     <script src="./analytics-google.js?v=1" defer></script>
     <script data-structured-data type="application/ld+json"></script>
   </head>
@@ -101,16 +101,22 @@
             <button type="button" data-lang="zh" aria-pressed="false">普通</button>
             <button type="button" data-lang="yue" aria-pressed="false">廣東</button>
           </div>
-          <a class="button button-brass header-book" aria-disabled="true" data-booking-link>
-            <span data-booking-label data-i18n="bookNow">Book now</span>
-            <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
-          </a>
+
         </div>
       </div>
     </header>
 
     <main id="main">
       <section class="hero hero-condensed" id="top" aria-labelledby="hero-title">
+        <div class="mobile-video-hero">
+          <video class="mobile-hero-video" src="./assets/hero/reel-01-2s.mp4" poster="./assets/reel/reel-01.webp" muted autoplay playsinline preload="auto" aria-label="Herbal facial treatment at Hailey Beauty"></video>
+          <video class="mobile-hero-video mobile-hero-video-next" muted playsinline preload="auto" aria-hidden="true"></video>
+          <div class="mobile-hero-actions">
+            <a class="mobile-hero-book" data-booking-link><span data-i18n="bookNow">Book now</span></a>
+            <a class="mobile-hero-treatments" href="#prices"><span data-i18n="viewTreatments">View treatments</span></a>
+            <button class="hero-whatsapp" type="button" data-contact-open aria-haspopup="dialog" aria-controls="contact-dialog"><span class="message-service-icons" aria-hidden="true"><img src="./assets/whatsapp.svg?v=2" width="16" height="16" alt="" /><img src="./assets/wechat.svg?v=2" width="16" height="16" alt="" /></span><span data-i18n="messageUs">Message us</span></button>
+          </div>
+        </div>
         <div class="hero-inner">
           <div class="hero-copy">
             <p class="hero-announcement" data-i18n="heroAnnouncement">Free skin analysis included</p>
@@ -135,6 +141,7 @@
               Thirty years of Hong Kong facial practice, now tailoring herbal care for London skin.
             </p>
             <div class="hero-actions">
+              <button class="hero-whatsapp" type="button" data-contact-open aria-haspopup="dialog" aria-controls="contact-dialog"><span class="message-service-icons" aria-hidden="true"><img src="./assets/whatsapp.svg?v=2" width="16" height="16" alt="" /><img src="./assets/wechat.svg?v=2" width="16" height="16" alt="" /></span><span data-i18n="messageUs">Message us</span></button>
               <a class="button button-primary" aria-disabled="true" data-booking-link>
                 <span data-booking-label data-i18n="bookNow">Book now</span>
                 <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
@@ -284,8 +291,43 @@
 
       <section class="ritual section-dark" id="treatments" aria-labelledby="ritual-title">
         <div class="ritual-visual reveal" data-depth="0.035">
-          <figure class="ritual-image ritual-image-feature">
-            <img src="./assets/skin-analysis-session.webp" alt="A client receiving a digital skin analysis at Hailey Beauty" loading="lazy" />
+          <figure class="ritual-image ritual-image-feature studio-carousel" aria-label="Studio and treatment photos" aria-roledescription="carousel">
+            <div class="studio-carousel-track" tabindex="0" aria-label="Studio photos. Use left and right arrow keys to browse.">
+<img src="./assets/skin-analysis-session.webp" alt="A client receiving a digital skin analysis at Hailey Beauty" width="1200" height="1600" loading="lazy" />
+<img
+                  src="./assets/studio-treatment-room.webp"
+                  alt="A prepared treatment bed and facial equipment at Hailey Beauty"
+                  width="1200"
+                  height="1600"
+                  loading="lazy"
+                  decoding="async"
+                />
+<img
+                  src="./assets/skin-analysis-device.webp"
+                  alt="Digital skin analysis equipment inside the London studio"
+                  width="1125"
+                  height="1500"
+                  loading="lazy"
+                  decoding="async"
+                />
+<img
+                  src="./assets/blue-crystal-after.webp"
+                  alt="A client immediately after the Blue Crystal Collagen Facial"
+                  width="1200"
+                  height="1600"
+                  loading="lazy"
+                  decoding="async"
+                />
+<img
+                  src="./assets/studio-room-wide.webp"
+                  alt="The treatment room at Hailey Beauty with curtained beds and facial equipment"
+                  width="1200"
+                  height="1600"
+                  loading="lazy"
+                  decoding="async"
+                />
+            </div>
+
           </figure>
           <p class="vertical-note" aria-hidden="true">ANALYSE · TAILOR · TREAT</p>
         </div>
@@ -317,16 +359,12 @@
       <section class="prices section-bone" id="prices" aria-labelledby="prices-title">
         <header class="editorial-head reveal">
           <div>
-            <p id="prices-title" class="micro-label" role="heading" aria-level="2"><span aria-hidden="true">01</span><span data-i18n="pricesKicker">Treatments &amp; prices</span></p>
+            <h2 id="prices-title" data-i18n="heroTitle">Herbal Facials</h2>
+            <p data-i18n="heroTitleDetail">with Hong Kong Expertise</p>
           </div>
         </header>
 
         <div class="native-price-list">
-          <a class="price-bookbar" aria-disabled="true" data-booking-link>
-            <span><span data-i18n="priceBarTitle">Book a treatment</span> <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
-            <small data-i18n="priceBarNote">Free skin analysis</small>
-          </a>
-
           <div class="price-tabs reveal" role="tablist" aria-label="Service categories">
             <button
               class="price-tab is-active"
@@ -393,55 +431,65 @@
           >
             <h3 id="signature-facials-title">Signature Facials</h3>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment" open>
+              <summary class="treatment-head">
                 <h4>Bespoke Glow Facial Express</h4>
                 <p class="treatment-meta"><span class="treatment-duration">30min</span><span class="treatment-price">£38.00</span></p>
-              </header>
-              <p>
-                A quick refresh for clearer, smoother and lighter-feeling skin when you want an on-the-day skin boost. The facial massage will relax all your muscles, leaving you feeling relaxed and ready for the rest of the day.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  A quick refresh for clearer, smoother and lighter-feeling skin when you want an on-the-day skin boost. The facial massage will relax all your muscles, leaving you feeling relaxed and ready for the rest of the day.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
-                <h4>Brightening Milk Glow Facial</h4>
+            <details class="treatment">
+              <summary class="treatment-head">
+                <h4>Korean Glass Skin Facial</h4>
                 <p class="treatment-meta"><span class="treatment-duration">1h 15min</span><span class="treatment-price">£88.00</span></p>
-              </header>
-              <p>
-                A glow-boosting facial for dull or tired-looking skin that combines gentle resurfacing, brightening actives and comforting hydration for a fresher, more luminous finish.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  A glow-boosting facial for dull or tired-looking skin that combines gentle resurfacing, brightening actives and comforting hydration for a fresher, more luminous finish.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>Gua Sha Lift Facial</h4>
                 <p class="treatment-meta"><span class="treatment-duration">40min</span><span class="treatment-price">£55.00</span></p>
-              </header>
-              <p>
-                A machine-free sculpting facial using expert hand massage and Gua Sha to support lymphatic drainage, reduce puffiness and leave the skin looking fresher, lifted and radiant.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  A machine-free sculpting facial using expert hand massage and Gua Sha to support lymphatic drainage, reduce puffiness and leave the skin looking fresher, lifted and radiant.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>Herbal Congestion and Brightening Facial</h4>
                 <p class="treatment-meta"><span class="treatment-duration">1h 30min</span><span class="treatment-price">£78.00</span></p>
-              </header>
-              <p>
-                A herbal-based treatment designed for congestion, post-breakout marks, uneven tone, hormonal acne and the appearance of pigmentation while remaining gentle on younger or more sensitive skin.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  A herbal-based treatment designed for congestion, post-breakout marks, uneven tone, hormonal acne and the appearance of pigmentation while remaining gentle on younger or more sensitive skin.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>Relaxation Massage Facial</h4>
                 <p class="treatment-meta"><span class="treatment-duration">40min</span><span class="treatment-price">£55.00</span></p>
-              </header>
-              <p>
-                Relax all your muscles with this relaxation facial that will remove all tension from your face and reset your nervous system. This long facial massage will open your lymph nodes, making each movement feel even better.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  Relax all your muscles with this relaxation facial that will remove all tension from your face and reset your nervous system. This long facial massage will open your lymph nodes, making each movement feel even better.
+                </p>
+              </div>
+            </details>
           </section>
 
           <section
@@ -453,55 +501,65 @@
           >
             <h3 id="advanced-treatment-title">Advanced Treatment</h3>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>Blue Crystal Collagen Facial</h4>
                 <p class="treatment-meta"><span class="treatment-duration">1h 15min</span><span class="treatment-price">£88.00</span></p>
-              </header>
-              <p>
-                A firming and intensely hydrating facial created to improve skin comfort, softness and radiance while supporting a smoother, lifted appearance. This includes a highly effective collagen mask that is suitable for all skin types.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  A firming and intensely hydrating facial created to improve skin comfort, softness and radiance while supporting a smoother, lifted appearance. This includes a highly effective collagen mask that is suitable for all skin types.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>DNA Booster Renewal Facial</h4>
                 <p class="treatment-meta"><span class="treatment-duration">1h 15min</span><span class="treatment-price">£120.00</span></p>
-              </header>
-              <p>
-                A results-led treatment that uses stem cells, which are growing in popularity, to stimulate cells to repair and regenerate the skin, improve texture and plump fine lines and lost volume. It helps minimise the appearance of fine lines, counteract dryness and redness, and improve skin tone and radiance.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  A results-led treatment that uses stem cells, which are growing in popularity, to stimulate cells to repair and regenerate the skin, improve texture and plump fine lines and lost volume. It helps minimise the appearance of fine lines, counteract dryness and redness, and improve skin tone and radiance.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>HIFU Skin Tightening &amp; Lifting Cheeks</h4>
                 <p class="treatment-meta"><span class="treatment-duration">40min</span><span class="treatment-price">£500.00</span></p>
-              </header>
-              <p>
-                High-intensity focused ultrasound, also known as HIFU, achieves impressive skin-tightening and lifting effects. This treatment targets fat cells under the skin to shrink them, creating a more toned and slender appearance.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  High-intensity focused ultrasound, also known as HIFU, achieves impressive skin-tightening and lifting effects. This treatment targets fat cells under the skin to shrink them, creating a more toned and slender appearance.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>HIFU Skin Tightening &amp; Lifting Forehead</h4>
                 <p class="treatment-meta"><span class="treatment-duration">40min</span><span class="treatment-price">£250.00</span></p>
-              </header>
-              <p>
-                High-intensity focused ultrasound, also known as HIFU, achieves impressive skin-tightening and lifting effects. This treatment targets fat cells under the skin to shrink them, creating a more toned and slender appearance.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  High-intensity focused ultrasound, also known as HIFU, achieves impressive skin-tightening and lifting effects. This treatment targets fat cells under the skin to shrink them, creating a more toned and slender appearance.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>HIFU Skin Tightening &amp; Lifting Full Face And Neck</h4>
                 <p class="treatment-meta"><span class="treatment-duration">1h</span><span class="treatment-price">£900.00</span></p>
-              </header>
-              <p>
-                High-intensity focused ultrasound, also known as HIFU, achieves impressive skin-tightening and lifting effects. This treatment targets fat cells under the skin to shrink them, creating a more toned and slender appearance.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  High-intensity focused ultrasound, also known as HIFU, achieves impressive skin-tightening and lifting effects. This treatment targets fat cells under the skin to shrink them, creating a more toned and slender appearance.
+                </p>
+              </div>
+            </details>
           </section>
 
           <section
@@ -513,55 +571,65 @@
           >
             <h3 id="packages-title">Packages</h3>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>3 for 2 Blue Crystal Collagen Treatment</h4>
                 <p class="treatment-meta"><span class="treatment-duration">1h</span><span class="treatment-price">£176.00</span></p>
-              </header>
-              <p>
-                Book a package of 3 Blue Crystal Collagen facials and your first session is completely free. Enjoy three professional treatments designed to refresh and restore your skin — pay for facials 2 and 3, and facial 1 is on us. Best facial treatment for dehydrated, dull, wrinkled skin.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  Book a package of 3 Blue Crystal Collagen facials and your first session is completely free. Enjoy three professional treatments designed to refresh and restore your skin — pay for facials 2 and 3, and facial 1 is on us. Best facial treatment for dehydrated, dull, wrinkled skin.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>3 for 2 Gua Sha Lift Facial</h4>
                 <p class="treatment-meta"><span class="treatment-duration">1h</span><span class="treatment-price">£110.00</span></p>
-              </header>
-              <p>
-                Book a package of 3 Gua Sha Lift facials and your first session is completely free. Enjoy three professional treatments designed to hydrate and sculpt your face — pay for facials 2 and 3, and facial 1 is on us. Best facial treatment for sculpting, lifting and facial slimming. We use Lymphatic Drainage techniques and traditional Gua Sha to create visible slimming without damaging procedures.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  Book a package of 3 Gua Sha Lift facials and your first session is completely free. Enjoy three professional treatments designed to hydrate and sculpt your face — pay for facials 2 and 3, and facial 1 is on us. Best facial treatment for sculpting, lifting and facial slimming. We use Lymphatic Drainage techniques and traditional Gua Sha to create visible slimming without damaging procedures.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>3 for 2 Herbal Acne Package</h4>
                 <p class="treatment-meta"><span class="treatment-duration">1h</span><span class="treatment-price">£156.00</span></p>
-              </header>
-              <p>
-                Book a package of 3 Herbal Congestion and Brightening facials and your first session is completely free. Enjoy three professional treatments designed to refresh and restore your skin — pay for facials 2 and 3, and facial 1 is on us. Best facial treatment for acne-prone skin, scarring and hyperpigmentation.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  Book a package of 3 Herbal Congestion and Brightening facials and your first session is completely free. Enjoy three professional treatments designed to refresh and restore your skin — pay for facials 2 and 3, and facial 1 is on us. Best facial treatment for acne-prone skin, scarring and hyperpigmentation.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>3 for 2 Relaxation Massage Facial</h4>
                 <p class="treatment-meta"><span class="treatment-duration">1h</span><span class="treatment-price">£110.00</span></p>
-              </header>
-              <p>
-                Book a package of 3 Relaxation Massage facials and your first session is completely free. Enjoy three professional treatments designed to refresh and restore your skin — pay for facials 2 and 3, and facial 1 is on us. Best facial treatment for tired, dull or stressed skin. Great for a treat to yourself for complete relaxation.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  Book a package of 3 Relaxation Massage facials and your first session is completely free. Enjoy three professional treatments designed to refresh and restore your skin — pay for facials 2 and 3, and facial 1 is on us. Best facial treatment for tired, dull or stressed skin. Great for a treat to yourself for complete relaxation.
+                </p>
+              </div>
+            </details>
 
-            <article class="treatment">
-              <header class="treatment-head">
+            <details class="treatment">
+              <summary class="treatment-head">
                 <h4>Free Skin Analysis and Skin Plan</h4>
                 <p class="treatment-meta"><span class="treatment-duration">1h</span><span class="treatment-price">£0.00</span></p>
-              </header>
-              <p>
-                Book your free skin analysis now — limited spaces available. This includes a skin analysis using the latest technology to tell you your skin type and uncover deeper skin issues. Using this analysis, a 7-day Skin Transformation Plan is created and tailored to your results. An additional £20 store credit will be given with every analysis to give your skin that boost that it needs.
-              </p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>
+                  Book your free skin analysis now — limited spaces available. This includes a skin analysis using the latest technology to tell you your skin type and uncover deeper skin issues. Using this analysis, a 7-day Skin Transformation Plan is created and tailored to your results. An additional £20 store credit will be given with every analysis to give your skin that boost that it needs.
+                </p>
+              </div>
+            </details>
           </section>
 
           <section
@@ -573,44 +641,55 @@
           >
             <h3 id="waxing-title">Waxing</h3>
 
-            <article class="treatment treatment-compact">
-              <header class="treatment-head">
+            <details class="treatment treatment-compact">
+              <summary class="treatment-head">
                 <h6>Back</h6>
                 <p class="treatment-meta"><span class="treatment-duration">30min</span><span class="treatment-price">£35.00</span></p>
-              </header>
-            </article>
+              </summary>
+              <div class="treatment-body">
 
-            <article class="treatment treatment-compact">
-              <header class="treatment-head">
+              </div>
+            </details>
+
+            <details class="treatment treatment-compact">
+              <summary class="treatment-head">
                 <h6>Bikini Line</h6>
                 <p class="treatment-meta"><span class="treatment-duration">20min</span><span class="treatment-price">£25.00</span></p>
-              </header>
-              <p>Bikini line only for female intimate waxing. Brazilian and Hollywood waxing are not offered.</p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>Bikini line only for female intimate waxing. Brazilian and Hollywood waxing are not offered.</p>
+              </div>
+            </details>
 
-            <article class="treatment treatment-compact">
-              <header class="treatment-head">
+            <details class="treatment treatment-compact">
+              <summary class="treatment-head">
                 <h6>Full Leg</h6>
                 <p class="treatment-meta"><span class="treatment-duration">45min</span><span class="treatment-price">£40.00</span></p>
-              </header>
-              <p>Smooth full-leg hair removal using strip wax.</p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>Smooth full-leg hair removal using strip wax.</p>
+              </div>
+            </details>
 
-            <article class="treatment treatment-compact">
-              <header class="treatment-head">
+            <details class="treatment treatment-compact">
+              <summary class="treatment-head">
                 <h6>Half Leg</h6>
                 <p class="treatment-meta"><span class="treatment-duration">20min</span><span class="treatment-price">£25.00</span></p>
-              </header>
-              <p>Efficient strip wax treatment for lower or upper legs.</p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>Efficient strip wax treatment for lower or upper legs.</p>
+              </div>
+            </details>
 
-            <article class="treatment treatment-compact">
-              <header class="treatment-head">
+            <details class="treatment treatment-compact">
+              <summary class="treatment-head">
                 <h6>Underarm</h6>
                 <p class="treatment-meta"><span class="treatment-duration">15min</span><span class="treatment-price">£18.00</span></p>
-              </header>
-              <p>A comfortable option for a sensitive area with a smooth finish.</p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>A comfortable option for a sensitive area with a smooth finish.</p>
+              </div>
+            </details>
           </section>
 
           <section
@@ -622,45 +701,55 @@
           >
             <h3 id="male-waxing-title">Male Waxing</h3>
 
-            <article class="treatment treatment-compact">
-              <header class="treatment-head">
+            <details class="treatment treatment-compact">
+              <summary class="treatment-head">
                 <h6>Back and Shoulder</h6>
                 <p class="treatment-meta"><span class="treatment-duration">40min</span><span class="treatment-price">£35.00</span></p>
-              </header>
-              <p>A fuller upper-body treatment for the back and shoulder area.</p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>A fuller upper-body treatment for the back and shoulder area.</p>
+              </div>
+            </details>
 
-            <article class="treatment treatment-compact">
-              <header class="treatment-head">
+            <details class="treatment treatment-compact">
+              <summary class="treatment-head">
                 <h6>Chest</h6>
                 <p class="treatment-meta"><span class="treatment-duration">35min</span><span class="treatment-price">£35.00</span></p>
-              </header>
-              <p>Chest hair removal using strip wax.</p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>Chest hair removal using strip wax.</p>
+              </div>
+            </details>
 
-            <article class="treatment treatment-compact">
-              <header class="treatment-head">
+            <details class="treatment treatment-compact">
+              <summary class="treatment-head">
                 <h6>Chest and Abdomen</h6>
                 <p class="treatment-meta"><span class="treatment-duration">45min</span><span class="treatment-price">£45.00</span></p>
-              </header>
-              <p>Combined front-body waxing for a smoother finish.</p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>Combined front-body waxing for a smoother finish.</p>
+              </div>
+            </details>
 
-            <article class="treatment treatment-compact">
-              <header class="treatment-head">
+            <details class="treatment treatment-compact">
+              <summary class="treatment-head">
                 <h6>Full Leg</h6>
                 <p class="treatment-meta"><span class="treatment-duration">50min</span><span class="treatment-price">£50.00</span></p>
-              </header>
-              <p>Full-leg hair removal using strip wax.</p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>Full-leg hair removal using strip wax.</p>
+              </div>
+            </details>
 
-            <article class="treatment treatment-compact">
-              <header class="treatment-head">
+            <details class="treatment treatment-compact">
+              <summary class="treatment-head">
                 <h6>Half Leg</h6>
                 <p class="treatment-meta"><span class="treatment-duration">30min</span><span class="treatment-price">£30.00</span></p>
-              </header>
-              <p>Efficient strip wax treatment for lower or upper legs.</p>
-            </article>
+              </summary>
+              <div class="treatment-body">
+                <p>Efficient strip wax treatment for lower or upper legs.</p>
+              </div>
+            </details>
           </section>
 
         </div>
@@ -668,18 +757,7 @@
 
       <section class="about section-bone" id="about" aria-labelledby="about-title">
         <div class="about-copy reveal">
-          <h2 id="about-title" data-i18n="aboutTitle">Hong Kong practice, made personal in London.</h2>
-          <p class="section-lead" data-i18n="aboutLead">
-            Hailey Beauty grew from two Hong Kong salons and a personal understanding of persistent acne.
-          </p>
-          <p data-i18n="aboutCopy">
-            That experience still shapes the studio: careful skin reading, herbal knowledge, considered technology and treatments tailored without pressure.
-          </p>
-          <dl class="heritage-notes">
-            <div><dt>30</dt><dd data-i18n="yearsPractice">years of practice</dd></div>
-            <div><dt>2</dt><dd data-i18n="hongKongSalons">Hong Kong salons</dd></div>
-            <div><dt>3</dt><dd data-i18n="consultLanguages">consultation languages</dd></div>
-          </dl>
+          <h2 id="about-title" data-i18n="aboutTitle">Hong Kong beauty in London.</h2>
         </div>
         <figure class="about-portrait reveal" data-depth="0.025">
           <img src="./assets/studio-overview.webp" alt="The private treatment area inside Hailey Beauty London" loading="lazy" />
@@ -776,11 +854,22 @@
     </footer>
 
     <nav class="bottom-actions" aria-label="Book or message the studio">
+      <p class="bottom-actions-offer" data-i18n="heroAnnouncement">Free skin analysis included</p>
       <div class="bottom-actions-inner">
         <a aria-disabled="true" data-booking-link><span data-i18n="bookNow">Book now</span></a>
-        <a href="https://wa.me/message/SMSXCZW2PJLBN1" target="_blank" rel="noopener noreferrer"><span data-i18n="messageUs">Message us</span></a>
+        <button type="button" data-contact-open aria-haspopup="dialog" aria-controls="contact-dialog"><span class="message-service-icons" aria-hidden="true"><img src="./assets/whatsapp.svg?v=2" width="16" height="16" alt="" /><img src="./assets/wechat.svg?v=2" width="16" height="16" alt="" /></span><span data-i18n="messageUs">Message us</span></button>
       </div>
     </nav>
+
+    <dialog id="contact-dialog" class="contact-dialog" aria-labelledby="contact-title" aria-describedby="contact-description">
+      <form method="dialog"><button class="contact-close" type="submit" aria-label="Close" data-contact-close><svg aria-hidden="true"><use href="#icon-close"></use></svg></button></form>
+      <h2 id="contact-title" data-i18n="messageUs">Message us</h2>
+      <p id="contact-description" data-i18n="contactChoose">Choose how you’d like to get in touch.</p>
+      <div class="contact-options" data-contact-options>
+        <a class="contact-option" href="https://wa.me/message/SMSXCZW2PJLBN1" target="_blank" rel="noopener noreferrer"><img src="./assets/whatsapp.svg?v=2" width="24" height="24" alt="" />WhatsApp</a>
+        <a class="contact-option" href="https://u.wechat.com/kB9Gd8HE0IVpdQa_U1kJo8k?s=2" target="_blank" rel="noopener noreferrer"><img src="./assets/wechat.svg?v=2" width="24" height="24" alt="" />WeChat</a>
+      </div>
+    </dialog>
 
     <aside class="consent" data-consent hidden aria-labelledby="consent-text">
       <p id="consent-text" data-i18n="consentText">We use cookies to understand how the site is used and to measure our ads.</p>
@@ -790,7 +879,7 @@
       </div>
     </aside>
 
-    <script src="./script.js?v=22"></script>
+    <script src="./script.js?v=36"></script>
     <script src="./analytics-tracker.js?v=3" defer></script>
   </body>
 </html>
